@@ -2,7 +2,7 @@
 
 **简体中文**
 
-[![CI](https://github.com/GuohvLiu/FVBT/actions/workflows/ci.yml/badge.svg)](https://github.com/GuohvLiu/FVBT/actions/workflows/ci.yml)
+[![CI](https://github.com/GuohvLiu/fvbt/actions/workflows/ci.yml/badge.svg)](https://github.com/GuohvLiu/fvbt/actions/workflows/ci.yml)
 ![version](https://img.shields.io/badge/version-1.0.0-0f766e)
 ![license](https://img.shields.io/badge/license-MIT-0f766e)
 ![Vue](https://img.shields.io/badge/Vue-3.5-42b883)
@@ -230,7 +230,7 @@ FVBT
 export const siteConfig = {
   name: import.meta.env.VITE_APP_TITLE || 'FVBT',
   url: (import.meta.env.VITE_SITE_URL || 'https://fvbt.example.com').replace(/\/+$/, ''),
-  repository: 'https://github.com/GuohvLiu/FVBT', // 换成自己的仓库
+  repository: 'https://github.com/GuohvLiu/fvbt', // 换成自己的仓库
   license: 'MIT',
   // ...
 }
@@ -346,13 +346,13 @@ dist/
 
 ### GitHub Pages
 
-仓库自带 `.github/workflows/pages.yml`，push 到 `main` 后自动构建并发布到 `https://guohvliu.github.io/FVBT/`。
+仓库自带 `.github/workflows/pages.yml`，push 到 `main` 后自动构建并发布到 `https://guohvliu.github.io/fvbt/`。
 
 Pages 的项目页挂在子路径 `/FVBT/` 下，所以构建要带前缀，由 `.env.pages` 提供：
 
 ```
-VITE_SITE_URL=https://guohvliu.github.io/FVBT
-VITE_BASE_PATH=/FVBT/
+VITE_SITE_URL=https://guohvliu.github.io/fvbt
+VITE_BASE_PATH=/fvbt/
 ```
 
 `vite.config.ts` 读取 `VITE_BASE_PATH` 作为 `base`，`main.ts` 把 `import.meta.env.BASE_URL` 交给 `ViteSSG`，路由前缀、静态资源地址、canonical 与 hreflang 会一起跟着变；本地验证用：

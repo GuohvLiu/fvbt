@@ -8,11 +8,11 @@
   "author": "GuohvLiu",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GuohvLiu/FVBT.git"
+    "url": "git+https://github.com/GuohvLiu/fvbt.git"
   },
-  "homepage": "https://github.com/GuohvLiu/FVBT#readme",
+  "homepage": "https://github.com/GuohvLiu/fvbt#readme",
   "bugs": {
-    "url": "https://github.com/GuohvLiu/FVBT/issues"
+    "url": "https://github.com/GuohvLiu/fvbt/issues"
   },
   "engines": {
     "node": ">=22.12.0",
