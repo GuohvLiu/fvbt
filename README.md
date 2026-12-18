@@ -364,6 +364,8 @@ npx vite preview --mode pages   # 访问 http://localhost:4173/FVBT/
 
 首次发布需要在仓库 **Settings → Pages** 把 Source 选成 **GitHub Actions**，工作流才有发布权限；换成自己的仓库时，把 `.env.pages` 里的 `/FVBT/` 改成仓库名即可。
 
+流程是 `pages.yml` 里的两段：先构建并上传产物，再交给 `deploy-pages` 发出去，地址取 `steps.deployment.outputs.page_url`。仓库里不用放任何 Secret——Pages 用的是 GitHub 自己签发的 `id-token`，workflow 里已经声明了 `pages: write` 与 `id-token: write`。`ci.yml` 只做 lint、类型、格式与构建检查，也不发版。
+
 ### Netlify
 
 仓库根目录已带 `netlify.toml`：
